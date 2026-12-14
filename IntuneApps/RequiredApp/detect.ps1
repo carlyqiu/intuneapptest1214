@@ -8,5 +8,5 @@ if (-not $git) {
     exit 1
 }
 
-Write-Output 'Detected: git'
+Write-Output 'updated'
 exit 0
